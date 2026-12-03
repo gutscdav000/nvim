@@ -54,6 +54,11 @@ return require('packer').startup(function(use)
     run = 'curl -L https://github.com/Saghen/blink.cmp/releases/download/v1.3.1/aarch64-apple-darwin.dylib -o lua/blink_cmp_fuzzy.so',
   }
 
+  use {
+    'MeanderingProgrammer/render-markdown.nvim',
+    requires = { 'nvim-tree/nvim-web-devicons' },
+  }
+
   config = {
     luarocks = false,
   }

@@ -33,6 +33,7 @@ Leader key is `<Space>` (`vim.g.mapleader = " "`).
 | `<leader>tn`  | n    | Create a project terminal                       | `after/plugin/toggleterm.lua` |
 | `<leader>ts`  | n    | Select a shell terminal                         | `after/plugin/toggleterm.lua` |
 | `<leader>u`   | n    | Toggle Undotree                                 | `after/plugin/undotree.lua`   |
+| `<leader>mr`  | n    | Toggle in-buffer Markdown render for buffer     | `after/plugin/render-markdown.lua` |
 | `ys`          | n    | nvim-surround: surround with motion (e.g. `ysiw)`) | `after/plugin/nvim-surround.lua` |
 | `cs`          | n    | nvim-surround: change surrounding (e.g. `cs"'`) | `after/plugin/nvim-surround.lua` |
 | `ds`          | n    | nvim-surround: delete surrounding (e.g. `ds(`)  | `after/plugin/nvim-surround.lua` |

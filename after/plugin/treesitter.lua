@@ -8,6 +8,7 @@ configs.setup({
         "javascript",
         "rust",
         "markdown",
+        "markdown_inline",
         "html",
         "scala",
     },
