@@ -1,5 +1,14 @@
 onboarding = false
 
+# Vim keys in navigate mode (after prefix+w). j/k move the workspace
+# selection; arrows still work. Pane focus there moves to shift+j/shift+k
+# (prefix+j/prefix+k still focus panes outside navigate mode).
+[keys]
+navigate_workspace_down = ["down", "j"]
+navigate_workspace_up = ["up", "k"]
+navigate_pane_down = "shift+j"
+navigate_pane_up = "shift+k"
+
 [theme]
 name = "catppuccin"
 auto_switch = false
