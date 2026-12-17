@@ -14,6 +14,7 @@ Leader key is `<Space>` (`vim.g.mapleader = " "`).
 | `<leader>pv`  | n    | Oil: open parent directory                      | `after/plugin/oil.lua`        |
 | `-`           | n    | Oil: open parent directory                      | `after/plugin/oil.lua`        |
 | `<leader>pd`  | n    | Oil: open parent directory in a floating window | `after/plugin/oil.lua`        |
+| `<leader>pr`  | n    | CodeDiff: review a pull request by number (prompts) | `after/plugin/codediff.lua` |
 | `<leader>pf`  | n    | Telescope: find files                           | `after/plugin/telescope.lua`  |
 | `<C-p>`       | n    | Telescope: find git-tracked files               | `after/plugin/telescope.lua`  |
 | `<leader>ps`  | n    | Telescope: grep for a prompted string           | `after/plugin/telescope.lua`  |

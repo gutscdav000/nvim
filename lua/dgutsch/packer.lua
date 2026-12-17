@@ -31,6 +31,7 @@ return require('packer').startup(function(use)
   use('mbbill/undotree')
   use('tpope/vim-fugitive')
   use('kylechui/nvim-surround')
+  use { 'esmuellert/codediff.nvim', cmd = 'CodeDiff' }
 
   use { 'akinsho/toggleterm.nvim', tag = 'v2.13.1' }
   use {
