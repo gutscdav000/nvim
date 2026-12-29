@@ -8,13 +8,6 @@ flash.setup({})
 -- Normal and visual only. Operator-pending `s` is left alone: `ds`, `cs`
 -- and `ys` belong to nvim-surround. Flash's default `S` is not mapped,
 -- because nvim-surround uses `S` in visual mode.
-vim.keymap.set({ "n", "x" }, "s", function() flash.jump() end, { desc = "Flash: jump" })
-
--- README recipe "Jump to a line": a label on the start of every visible line.
-vim.keymap.set({ "n", "x" }, "<leader>l", function()
-	flash.jump({
-		search = { mode = "search", max_length = 0 },
-		label = { after = { 0, 0 } },
-		pattern = "^",
-	})
-end, { desc = "Flash: jump to a line" })
+vim.keymap.set({ "n", "x" }, "<leader>s", function()
+	flash.jump({ jump = { register = true, history = true } })
+end, { desc = "Flash: jump (repeat with n/N)" })

@@ -41,9 +41,10 @@ Leader key is `<Space>` (`vim.g.mapleader = " "`).
 | `cs`          | n    | nvim-surround: change surrounding (e.g. `cs"'`) | `after/plugin/nvim-surround.lua` |
 | `ds`          | n    | nvim-surround: delete surrounding (e.g. `ds(`)  | `after/plugin/nvim-surround.lua` |
 | `S`           | v    | nvim-surround: surround visual selection        | `after/plugin/nvim-surround.lua` |
-| `s`           | n, x | Flash: jump (type chars, then a label)          | `after/plugin/flash.lua`      |
-| `<leader>l`   | n, x | Flash: jump to a line (label on every line)     | `after/plugin/flash.lua`      |
+| `s`           | n, x | Hop: search, press Enter, then type a label    | `after/plugin/hop.lua`        |
+| `<leader>s`   | n, x | Flash: search with live labels and repeat with `n`/`N` | `after/plugin/flash.lua` |
 | `<leader>j`   | n, x | Hop: jump to a line (`:HopLine`)                | `after/plugin/hop.lua`        |
+| `<leader>l`   | n, x | Hop: jump in the same column (`:HopVertical`)   | `after/plugin/hop.lua`        |
 | `<C-space>`   | i    | blink.cmp: show / toggle documentation          | `after/plugin/blink-cmp.lua`  |
 | `<C-e>`       | i    | blink.cmp: hide the completion menu             | `after/plugin/blink-cmp.lua`  |
 | `<C-p>`       | i    | blink.cmp: select previous completion item      | `after/plugin/blink-cmp.lua`  |
