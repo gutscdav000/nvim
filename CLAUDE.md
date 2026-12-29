@@ -41,6 +41,9 @@ Leader key is `<Space>` (`vim.g.mapleader = " "`).
 | `cs`          | n    | nvim-surround: change surrounding (e.g. `cs"'`) | `after/plugin/nvim-surround.lua` |
 | `ds`          | n    | nvim-surround: delete surrounding (e.g. `ds(`)  | `after/plugin/nvim-surround.lua` |
 | `S`           | v    | nvim-surround: surround visual selection        | `after/plugin/nvim-surround.lua` |
+| `s`           | n, x | Hop: search, press Enter, then type a label    | `after/plugin/hop.lua`        |
+| `<leader>j`   | n, x | Hop: jump to a line (`:HopLine`)                | `after/plugin/hop.lua`        |
+| `<leader>l`   | n, x | Hop: jump in the same column (`:HopVertical`)   | `after/plugin/hop.lua`        |
 | `<C-space>`   | i    | blink.cmp: show / toggle documentation          | `after/plugin/blink-cmp.lua`  |
 | `<C-e>`       | i    | blink.cmp: hide the completion menu             | `after/plugin/blink-cmp.lua`  |
 | `<C-p>`       | i    | blink.cmp: select previous completion item      | `after/plugin/blink-cmp.lua`  |

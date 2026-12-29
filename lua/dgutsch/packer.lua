@@ -31,6 +31,8 @@ return require('packer').startup(function(use)
   use('mbbill/undotree')
   use('tpope/vim-fugitive')
   use('kylechui/nvim-surround')
+  -- Avy-style jumping.
+  use { 'smoka7/hop.nvim', tag = '*' }
   use { 'esmuellert/codediff.nvim', cmd = 'CodeDiff' }
 
   use { 'akinsho/toggleterm.nvim', tag = 'v2.13.1' }
