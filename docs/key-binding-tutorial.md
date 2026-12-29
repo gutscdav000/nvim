@@ -33,11 +33,15 @@ gra - code actions
 
 
 ## Navigation (jumplist)
-
+### history
 <C-o> - jump backwards (previous location)
 <C-i> - jump forward
 :jumps - show full jump history
 
+### Hop
+s or <leader>s search in buffer. press enter, then choose a label.
+<leader>j Jump to start of a line. (:HopLine)
+<leader>l jump to another line same column (:HopVertical)
 ## terminal insert mode (<C-\><C-p>), then use standard window resize commands
 - <C-w>+ / <C-w)- = increase/decrease height
 - <C-w>> / <C-w>< - increase/decrease width
