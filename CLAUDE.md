@@ -42,7 +42,6 @@ Leader key is `<Space>` (`vim.g.mapleader = " "`).
 | `ds`          | n    | nvim-surround: delete surrounding (e.g. `ds(`)  | `after/plugin/nvim-surround.lua` |
 | `S`           | v    | nvim-surround: surround visual selection        | `after/plugin/nvim-surround.lua` |
 | `s`           | n, x | Hop: search, press Enter, then type a label    | `after/plugin/hop.lua`        |
-| `<leader>s`   | n, x | Flash: search with live labels and repeat with `n`/`N` | `after/plugin/flash.lua` |
 | `<leader>j`   | n, x | Hop: jump to a line (`:HopLine`)                | `after/plugin/hop.lua`        |
 | `<leader>l`   | n, x | Hop: jump in the same column (`:HopVertical`)   | `after/plugin/hop.lua`        |
 | `<C-space>`   | i    | blink.cmp: show / toggle documentation          | `after/plugin/blink-cmp.lua`  |
