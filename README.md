@@ -122,18 +122,36 @@ Then `vim.lsp.enable()` activates them all.
 
 ## Step 3: Using LSP in Neovim
 
-Once configured, LSP features are available automatically when you open a file
-that matches a configured filetype. Neovim provides default keybindings:
+When a language server attaches, put the cursor on a symbol and use these keys
+in Normal mode. Here, `<leader>` is Space.
 
-| Keybinding     | Action                          |
-|----------------|---------------------------------|
-| `grn`          | Rename symbol                   |
-| `gra`          | Code action                     |
-| `grr`          | Show references                 |
-| `gri`          | Show implementations            |
-| `gO`           | Document symbols                |
-| `K`            | Hover documentation             |
-| `CTRL-]`       | Go to definition                |
+| Key | Action |
+| --- | --- |
+| `<C-]>` | Jump to the definition of the symbol. |
+| `grr` | Find references to the symbol. Use the quickfix list to browse multiple results. |
+| `grn` | Rename the symbol. Enter the new name and review the edits across files. |
+| `gri` | Find implementations of the symbol. |
+| `gra` | Show available code actions. |
+| `gO` | List symbols in the current file. |
+| `K` | Show hover documentation. |
+
+### Browse quickfix results
+
+| Key or command | Action |
+| --- | --- |
+| `]q` | Jump to the next quickfix entry. |
+| `[q` | Jump to the previous quickfix entry. |
+| `<leader>q` | Close the quickfix window. |
+| `:copen` | Reopen the quickfix window. |
+
+### Find files and review changes
+
+| Key | Action |
+| --- | --- |
+| `<leader>pf` | Find files by name with Telescope. |
+| `<C-p>` | Find Git-tracked files by name with Telescope. |
+| `<leader>gd` | Open CodeDiff to review uncommitted changes. |
+| `gd` | Use Vim's local declaration search in the current file. |
 
 Diagnostics (errors/warnings) appear inline automatically.
 
@@ -142,7 +160,7 @@ Diagnostics (errors/warnings) appear inline automatically.
 1. Open a project file (e.g., a `.rs` file inside a Cargo project)
 2. Run `:checkhealth lsp` to verify the server attached
 3. Try `K` on a symbol to see hover docs
-4. Try `CTRL-]` on a symbol to jump to its definition
+4. Try `<C-]>` on a symbol to jump to its definition
 
 ## Troubleshooting
 

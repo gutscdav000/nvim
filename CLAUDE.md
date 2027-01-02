@@ -18,6 +18,7 @@ Leader key is `<Space>` (`vim.g.mapleader = " "`).
 | `<leader>gd`  | n    | CodeDiff: review uncommitted changes            | `after/plugin/codediff.lua`   |
 | `<leader>gb`  | n    | CodeDiff: review branch against default branch  | `after/plugin/codediff.lua`   |
 | `<leader>pf`  | n    | Telescope: find files                           | `after/plugin/telescope.lua`  |
+| `<C-p>`       | n    | Telescope: find Git-tracked files               | `after/plugin/telescope.lua`  |
 | `<C-p>`       | n    | Telescope: find git-tracked files               | `after/plugin/telescope.lua`  |
 | `<leader>ps`  | n    | Telescope: grep for a prompted string           | `after/plugin/telescope.lua`  |
 | `<leader>a`   | n    | Harpoon: add current file to marks              | `after/plugin/harpoon.lua`    |

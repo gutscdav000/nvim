@@ -17,16 +17,18 @@
 
 ## lsp built in commands
 
-gd  - go to definition
-gD  - go to delcaration
-grr - show references
-gri - go to implementation
-g0 - document symbols (outline)
-K - hover documentation
-<C-s> insert - signature help
+- `<C-]>` jumps to the definition when the LSP provides tag lookup.
+- `gd` searches for a local declaration in the current file.
+- `gD` searches for a declaration from the start of the current file.
+- `grr` finds references. Use `]q` and `[q` to browse quickfix results.
+- `<leader>q` closes the quickfix window. Use `:copen` to reopen it.
+- `gri` finds implementations.
+- `gO` lists document symbols.
+- `K` shows hover documentation.
+- `<C-s>` shows signature help in Insert mode.
 
 ### other useful lsp actions:
-grn - rename symbol
+`grn` renames the symbol under the cursor.
 gra - code actions
 `:lua vim.diagnostic.open_float()` - show diagnostic popoup
 ]d / [d - Next/Previous diagnostic
@@ -53,6 +55,7 @@ The config already maps <C-w> in terminal mode to <C-\><C-n><C-w>, so you can sk
 ## fugative commands
 
 ## PR diff
+- `<leader>gd` opens CodeDiff to review uncommitted changes.
 - <leader>gds - PR diff --stat overview
 - <leader>gdd - PR diff as one unified buffer
 - <leader>gdt - PR difftool: side-by-side, file by file via quickfix

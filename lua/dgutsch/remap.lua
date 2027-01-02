@@ -1,5 +1,7 @@
 vim.g.mapleader = " "
 
+vim.keymap.set("n", "<leader>q", "<cmd>cclose<CR>", { desc = "Close quickfix list" })
+
 -- <leader>pv now opens oil (see after/plugin/oil.lua); oil disables netrw.
 
 vim.keymap.set("n", "<leader>fj", function()
