@@ -155,6 +155,19 @@ in Normal mode. Here, `<leader>` is Space.
 
 Diagnostics (errors/warnings) appear inline automatically.
 
+### Switch between a PR diff and source
+
+| Key | Action |
+| --- | --- |
+| `gf` in a normal buffer | Open the file whose path is under the cursor. |
+| `gf` in a CodeDiff pane | Open that file from disk in the previous tab at the current line. |
+| `gt` / `gT` | Switch to the next or previous tab. |
+| `1gt` / `2gt` | Switch directly to tab 1 or 2. |
+
+Check out the PR branch before opening the review with `<leader>pr`.
+From the PR side of the diff, press `gf` to open the checked-out source file.
+Use the LSP in that buffer and press `gt` to return to the diff tab.
+
 ## Step 4: Verify It Works
 
 1. Open a project file (e.g., a `.rs` file inside a Cargo project)
